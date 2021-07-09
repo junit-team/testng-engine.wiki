@@ -4,7 +4,7 @@
 - [ ] Execute `./gradlew clean publish closeAndReleaseSonatypeStagingRepository`
 - [ ] Tag current commit (e.g. `r1.0.0-M1`)
 - [ ] Change version in `gradle.properties` to new development version
-- [ ] Push to GitHub
 - [ ] Wait for release to be synced to Maven Central
+- [ ] Push to GitHub
 - [ ] Create release on GitHub
 - [ ] Send a tweet

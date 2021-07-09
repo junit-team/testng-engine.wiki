@@ -5,6 +5,7 @@
 - [ ] Tag current commit (e.g. `r1.0.0-M1`)
 - [ ] Change version in `gradle.properties` to new development version
 - [ ] Close milestone on GitHub
+- [ ] Update junit5-samples/junit5-multiple-engines
 - [ ] Wait for release to be synced to Maven Central
 - [ ] Push to GitHub
 - [ ] Create release on GitHub

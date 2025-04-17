@@ -1,7 +1,7 @@
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Change artifact version in README.MD
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew --no-configuration-cache clean publish closeAndReleaseSonatypeStagingRepository`
+- [ ] Execute `./gradlew --no-configuration-cache clean publishAllPublicationsToCentralPortal -PmavenCentralPublicationType=AUTOMATIC`
 - [ ] Tag current commit (e.g. `r1.0.0-M1`)
 - [ ] Change version in `gradle.properties` to new development version
 - [ ] Close milestone on GitHub
